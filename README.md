@@ -1,75 +1,64 @@
 <div align="center">
 
-# Emerson Jiménez
+# Emerson Jimenez
 
-**Strength & Conditioning Coach · Baseball Performance Analyst · SABR Member**
+**Baseball player development analytics · Strength & Conditioning (15+ years) · SABR member**
 
-Building **EP-TSP**, an open-source framework combining biomechanics, Statcast data,
-and strength & conditioning principles to evaluate baseball player performance.
+I turn tracking, motion-capture and force-plate data into decisions a club can act on:<br>
+what to expect, what to trust, and what to train.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/emerson-jiménez-94637392)
-[![Instagram](https://img.shields.io/badge/Instagram-@emersonperformance-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/emersonperformance)
+[Website](https://ejimenezperformance.github.io) · [Portfolio](https://ejimenezperformance.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/emerson-jiménez-94637392) · [Instagram](https://instagram.com/emersonperformance) · emersonjp1975@hotmail.com
 
 </div>
 
 ---
 
-## About
+**Background:** Pittsburgh Pirates DR Academy, Acereros de Monclova (LMB), Cardenales de Lara (LVBP). 2026 MLB Pipeline Player Development & Analytics Cohort.
 
-15+ years across MLB affiliate academies (Pittsburgh Pirates DR Academy),
-LMB (Acereros de Monclova), and LVBP (Cardenales de Lara). SABR member and
-2026 MLB Pipeline Player Development & Analytics Cohort participant.
+**Live app:** [EP Player Development Hub](https://ep-player-development.streamlit.app): diagnosis, next-start expectation and a 12-week offseason plan for any MLB hitter or pitcher.
 
-Every project below uses 100% public Statcast/Baseball Savant data, is
-fully reproducible, and — when a finding turned out to be wrong — says so
-in the same repo, corrected in the open.
+## Featured work
 
-## Featured Work
+| Project | Question | Result |
+|:--|:--|:--|
+| [**ep-player-development-hub**](https://github.com/ejimenezperformance/ep-player-development-hub) | What should a club expect from a starter's next start? | Reacting to the last start is **worse than assuming league average** (tested on 3,680 2026 starts). Streamlit app. |
+| [**ep-starter-hook-timing**](https://github.com/ejimenezperformance/ep-starter-hook-timing) | Which in-game fatigue signals are a starter's own? | Velocity fade repeats year to year (**r = 0.79**) and cuts prediction error **39%**; third-time-through splits do not repeat. |
+| [**ep-pitcher-extension**](https://github.com/ejimenezperformance/ep-pitcher-extension) | Is fastball extension worth training? | **+0.3 ft came with +0.79 CSW points**, about the same as +1.4 mph, velocity held constant. |
+| [**ep-mocap-pipeline**](https://github.com/ejimenezperformance/ep-mocap-pipeline) | Can raw C3D from different vendors become one trusted store? | **1,002 throws** from OptiTrack and Vicon: QA, filtering, events (ball release within **5 ms** of Vicon), Parquet/DuckDB/BigQuery, Airflow, CI. |
+| [**ep-force-plate-reliability**](https://github.com/ejimenezperformance/ep-force-plate-reliability) | Which jump metrics can detect a real change in one athlete? | Output (velocity, force, power) is reliable from **3 jumps**; strategy metrics (braking RFD, phase timing) are not, even with 20. |
+| [**ep-intl-signing-audit**](https://github.com/ejimenezperformance/ep-intl-signing-audit) | Is public international-signing data good enough to build on? | Yes, with three gaps. Team is **100%** reliable; bonus rounding moves tracked spend by at most **0.4%** of a pool. dbt tests + EN/ES explorer. |
 
-### 🎯 [ep-tsp-central-pattern](https://github.com/ejimenezperformance/ep-tsp-central-pattern)
-Re-verified this portfolio's core thesis (raw physical tool vs. specific
-skill) across hitting, pitching, and defense using original datasets from
-three prior projects. Hitting turned out to be the exception — and the
-repo documents exactly why, including a coefficient-scaling bug caught
-and corrected along the way.
+## More work
 
-### 🎯 [ep-pitch-recognition](https://github.com/ejimenezperformance/ep-pitch-recognition)
-Hitters' swing timing defaults to fastball calibration — early-swing rate
-jumps 30-45x against off-speed and breaking pitches, league-wide.
+**Front office & strategy**
+- [ep-abs-challenge-strategy](https://github.com/ejimenezperformance/ep-abs-challenge-strategy): ABS challenges in 2026. Teams captured 3.6 of 11.2 available wins; the value is in the eyes, not the timing. d3.js calculator.
+- [ep-new-pitch-effect](https://github.com/ejimenezperformance/ep-new-pitch-effect): the offseason "new pitch" bounce-back is mostly regression to the mean.
+- [ep-stuff-plus](https://github.com/ejimenezperformance/ep-stuff-plus): XGBoost Stuff+ with a seam-shifted-wake proxy, tested against next-season results.
+- [ep-prospect-board](https://github.com/ejimenezperformance/ep-prospect-board): combining several scout reports with measurables to rank international prospects and spend a bonus pool.
+- [ep-aaa-to-mlb](https://github.com/ejimenezperformance/ep-aaa-to-mlb) · [ep-team-diagnosis](https://github.com/ejimenezperformance/ep-team-diagnosis) · [ep-aging-curve-explorer](https://github.com/ejimenezperformance/ep-aging-curve-explorer) (R/Shiny)
 
-### 🎯 [ep-defense-intelligence](https://github.com/ejimenezperformance/ep-defense-intelligence)
-Extends the raw-tool-vs-skill pattern to defense for the first time:
-reaction and burst predict outfield range far better than raw sprint speed.
+**Player development & training**
+- [ep-offseason-dev-plan](https://github.com/ejimenezperformance/ep-offseason-dev-plan) · [ep-pitcher-velo-plan](https://github.com/ejimenezperformance/ep-pitcher-velo-plan) · [ep-defender-athleticism-plan](https://github.com/ejimenezperformance/ep-defender-athleticism-plan): from a Statcast decline to a 12-week offseason plan, against a natural-recovery baseline.
+- [ep-weekly-monitoring](https://github.com/ejimenezperformance/ep-weekly-monitoring) · [ep-hitter-time-budget](https://github.com/ejimenezperformance/ep-hitter-time-budget) · [ep-contact-point](https://github.com/ejimenezperformance/ep-contact-point) · [ep-swing-tracking](https://github.com/ejimenezperformance/ep-swing-tracking)
 
-### 🎯 [tj-recovery-trajectory](https://github.com/ejimenezperformance/tj-recovery-trajectory)
-Fusing S&C and biomechanics: velocity and arm-angle recovery trajectories
-for 5 verified Tommy John surgery cases.
+**Biomechanics & sports science**
+- [ep-throwing-biomech-reliability](https://github.com/ejimenezperformance/ep-throwing-biomech-reliability) · [ep-pitcher-biomech-replication](https://github.com/ejimenezperformance/ep-pitcher-biomech-replication) · [ep-tryout-velocity-replication](https://github.com/ejimenezperformance/ep-tryout-velocity-replication)
+- [ep-off-mound-throw-tracker](https://github.com/ejimenezperformance/ep-off-mound-throw-tracker): counting off-mound throws from video for workload.
 
-### 🎯 [elbow-injury-risk-validation](https://github.com/ejimenezperformance/elbow-injury-risk-validation)
-Empirically tested an arm-angle-based elbow torque proxy against real
-Tommy John surgery history — 165 pitchers, no meaningful separation
-found. A negative result, published because it's true.
-
-**[→ See all repositories](https://github.com/ejimenezperformance?tab=repositories)**
+**Data engineering & AI**
+- [ep-sql-pipeline](https://github.com/ejimenezperformance/ep-sql-pipeline) (Bronze/Silver/Gold in DuckDB) · [ep-before-signing-agent](https://github.com/ejimenezperformance/ep-before-signing-agent) (Google ADK + Gemini)
 
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Statcast](https://img.shields.io/badge/Statcast-Baseball_Savant-002D72?style=flat)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+Python (pandas, NumPy, SciPy, scikit-learn, XGBoost) · SQL (DuckDB, BigQuery) · dbt · Airflow · Docker · GitHub Actions · R/Shiny · Streamlit · d3.js · C3D (ezc3d) · Statcast · force plates · Blast
 
-## Methodology
+## How I work
 
-All projects follow the same standard: public data only, reproducible
-code, bilingual documentation (English/Spanish), and honest reporting of
-negative results and corrections — not just findings that confirm the
-hypothesis.
-
----
+- **A decision question first**, then a test chosen before looking at the results.
+- **Out-of-sample checks and confidence intervals** for every claim, labeled `CONFIRMED` or `INTERPRETATION`.
+- **Null results and corrections are published**, in the same repo, with what changed.
+- Reproducible code, EN/ES documentation, public or openly licensed data.
 
 <div align="center">
-<sub>Baseball Savant / Statcast data used for non-commercial analysis. Framework and design © Emerson Performance.</sub>
+<sub>Emerson Performance · Análisis para el desarrollo del jugador de béisbol</sub>
 </div>
