@@ -21,6 +21,7 @@ what to expect, what to trust, and what to train.
 
 | Project | Question | Result |
 |:--|:--|:--|
+| [**ep-projections**](https://github.com/ejimenezperformance/ep-projections) | Does Statcast improve a Marcel projection, and whom to trust when they disagree? | Out of sample (2021–2026), next-season error fell **5.7%** (hitters) and **7.2%** (pitchers); in the biggest disagreements Statcast was right **~2 of 3** times. Pre-registered, 2027 projections. |
 | [**ep-player-development-hub**](https://github.com/ejimenezperformance/ep-player-development-hub) | What should a club expect from a starter's next start? | Reacting to the last start is **worse than assuming league average** (tested on 3,680 2026 starts). Streamlit app. |
 | [**ep-starter-hook-timing**](https://github.com/ejimenezperformance/ep-starter-hook-timing) | Which in-game fatigue signals are a starter's own? | Velocity fade repeats year to year (**r = 0.79**) and cuts prediction error **39%**; third-time-through splits do not repeat. |
 | [**ep-pitcher-extension**](https://github.com/ejimenezperformance/ep-pitcher-extension) | Is fastball extension worth training? | **+0.3 ft came with +0.79 CSW points**, about the same as +1.4 mph, velocity held constant. |
