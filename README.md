@@ -42,6 +42,7 @@ what to expect, what to trust, and what to train.
 
 **Player development & training**
 - [ep-pd-early-alarms](https://github.com/ejimenezperformance/ep-pd-early-alarms): which early-season skill alarms PD can trust. A 1-mph fastball drop by June stays down 78% of the time; a half-season xwOBA drop barely beats no alarm. Pre-registered.
+- [ep-hitter-adaptability](https://github.com/ejimenezperformance/ep-hitter-adaptability): research note. Is adapting to pitch-to-pitch velocity changes a repeatable hitting skill? With Statcast, no (year-to-year r ≈ 0 vs 0.75 for whiff%), so the planned index was never built. Pre-set go/no-go.
 - [ep-offseason-dev-plan](https://github.com/ejimenezperformance/ep-offseason-dev-plan) · [ep-pitcher-velo-plan](https://github.com/ejimenezperformance/ep-pitcher-velo-plan) · [ep-defender-athleticism-plan](https://github.com/ejimenezperformance/ep-defender-athleticism-plan): from a Statcast decline to a 12-week offseason plan, against a natural-recovery baseline.
 - [ep-weekly-monitoring](https://github.com/ejimenezperformance/ep-weekly-monitoring) · [ep-hitter-time-budget](https://github.com/ejimenezperformance/ep-hitter-time-budget) · [ep-contact-point](https://github.com/ejimenezperformance/ep-contact-point) · [ep-swing-tracking](https://github.com/ejimenezperformance/ep-swing-tracking)
 
